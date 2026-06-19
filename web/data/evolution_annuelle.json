@@ -1,0 +1,32 @@
+[
+  {
+    "annee": 2016,
+    "trafic": 1783460736,
+    "variation_pct": 0.0
+  },
+  {
+    "annee": 2017,
+    "trafic": 1815123700,
+    "variation_pct": 1.78
+  },
+  {
+    "annee": 2018,
+    "trafic": 1843086244,
+    "variation_pct": 1.54
+  },
+  {
+    "annee": 2019,
+    "trafic": 1790906224,
+    "variation_pct": -2.83
+  },
+  {
+    "annee": 2020,
+    "trafic": 913388062,
+    "variation_pct": -49.0
+  },
+  {
+    "annee": 2021,
+    "trafic": 1218522295,
+    "variation_pct": 33.41
+  }
+]

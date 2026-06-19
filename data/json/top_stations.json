@@ -1,0 +1,82 @@
+[
+  {
+    "annee": 2021,
+    "rang": 1,
+    "station": "Gare Du Nord",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic": 34503097
+  },
+  {
+    "annee": 2021,
+    "rang": 2,
+    "station": "Saint-Lazare",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic": 33128384
+  },
+  {
+    "annee": 2021,
+    "rang": 1,
+    "station": "Gare Du Nord-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic": 32102825
+  },
+  {
+    "annee": 2021,
+    "rang": 3,
+    "station": "Gare De Lyon",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic": 28640475
+  },
+  {
+    "annee": 2021,
+    "rang": 2,
+    "station": "Gare De Lyon-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic": 27505309
+  },
+  {
+    "annee": 2021,
+    "rang": 3,
+    "station": "Chatelet-Les Halles-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic": 24100383
+  },
+  {
+    "annee": 2021,
+    "rang": 4,
+    "station": "Montparnasse-Bienvenue",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic": 20407224
+  },
+  {
+    "annee": 2021,
+    "rang": 4,
+    "station": "La Defense-Rer",
+    "reseau": "Rer",
+    "ville": "Puteaux",
+    "trafic": 17570475
+  },
+  {
+    "annee": 2021,
+    "rang": 5,
+    "station": "Nanterre-Prefecture",
+    "reseau": "Rer",
+    "ville": "Nanterre",
+    "trafic": 16665520
+  },
+  {
+    "annee": 2021,
+    "rang": 5,
+    "station": "Gare De L'Est",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic": 15538471
+  }
+]

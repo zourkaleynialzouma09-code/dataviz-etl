@@ -1,0 +1,3323 @@
+[
+  {
+    "station": "Chateau Rouge",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5841122,
+    "trafic_debut": 2664077,
+    "variation": 3177045,
+    "variation_pct": 119.25
+  },
+  {
+    "station": "Porte De Clichy",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5278497,
+    "trafic_debut": 4145014,
+    "variation": 1133483,
+    "variation_pct": 27.35
+  },
+  {
+    "station": "Mairie De Saint-Ouen",
+    "reseau": "Métro",
+    "ville": "Saint Ouen",
+    "trafic_fin": 4830810,
+    "trafic_debut": 4143606,
+    "variation": 687204,
+    "variation_pct": 16.58
+  },
+  {
+    "station": "Auber",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 6549601,
+    "trafic_debut": 5755055,
+    "variation": 794546,
+    "variation_pct": 13.81
+  },
+  {
+    "station": "Maisons-Alfort-Stade",
+    "reseau": "Métro",
+    "ville": "Maisons -Alfort",
+    "trafic_fin": 1702479,
+    "trafic_debut": 1831297,
+    "variation": -128818,
+    "variation_pct": -7.03
+  },
+  {
+    "station": "Chatelet-Les Halles-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 24100383,
+    "trafic_debut": 26356131,
+    "variation": -2255748,
+    "variation_pct": -8.56
+  },
+  {
+    "station": "Noisy-Champs",
+    "reseau": "Rer",
+    "ville": "Champs-Sur-Marne",
+    "trafic_fin": 4424587,
+    "trafic_debut": 4868790,
+    "variation": -444203,
+    "variation_pct": -9.12
+  },
+  {
+    "station": "Bobigny-Pantin-Raymond Queneau",
+    "reseau": "Métro",
+    "ville": "Pantin",
+    "trafic_fin": 2335465,
+    "trafic_debut": 2579124,
+    "variation": -243659,
+    "variation_pct": -9.45
+  },
+  {
+    "station": "Bry-Sur-Marne",
+    "reseau": "Rer",
+    "ville": "Bry-Sur-Marne",
+    "trafic_fin": 1925748,
+    "trafic_debut": 2151853,
+    "variation": -226105,
+    "variation_pct": -10.51
+  },
+  {
+    "station": "Boissy-Saint-Leger",
+    "reseau": "Rer",
+    "ville": "Boissy-Saint-Léger",
+    "trafic_fin": 2197101,
+    "trafic_debut": 2482050,
+    "variation": -284949,
+    "variation_pct": -11.48
+  },
+  {
+    "station": "Les Baconnets",
+    "reseau": "Rer",
+    "ville": "Antony",
+    "trafic_fin": 1597521,
+    "trafic_debut": 1806210,
+    "variation": -208689,
+    "variation_pct": -11.55
+  },
+  {
+    "station": "Val D'Europe",
+    "reseau": "Rer",
+    "ville": "Serris",
+    "trafic_fin": 3576573,
+    "trafic_debut": 4094800,
+    "variation": -518227,
+    "variation_pct": -12.66
+  },
+  {
+    "station": "Nogent-Sur-Marne",
+    "reseau": "Rer",
+    "ville": "Nogent-Sur-Marne",
+    "trafic_fin": 2358276,
+    "trafic_debut": 2704755,
+    "variation": -346479,
+    "variation_pct": -12.81
+  },
+  {
+    "station": "Mouton-Duvernet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1131403,
+    "trafic_debut": 1300317,
+    "variation": -168914,
+    "variation_pct": -12.99
+  },
+  {
+    "station": "Neuilly-Plaisance",
+    "reseau": "Rer",
+    "ville": "Neuilly-Sur-Seine",
+    "trafic_fin": 4680493,
+    "trafic_debut": 5390454,
+    "variation": -709961,
+    "variation_pct": -13.17
+  },
+  {
+    "station": "Sucy-Bonneuil",
+    "reseau": "Rer",
+    "ville": "Sucy-En-Brie",
+    "trafic_fin": 1993503,
+    "trafic_debut": 2298313,
+    "variation": -304810,
+    "variation_pct": -13.26
+  },
+  {
+    "station": "Bobigny-Pablo Picasso",
+    "reseau": "Métro",
+    "ville": "Bobigny",
+    "trafic_fin": 6561327,
+    "trafic_debut": 7737626,
+    "variation": -1176299,
+    "variation_pct": -15.2
+  },
+  {
+    "station": "Noisiel",
+    "reseau": "Rer",
+    "ville": "Noisiel",
+    "trafic_fin": 2273213,
+    "trafic_debut": 2681812,
+    "variation": -408599,
+    "variation_pct": -15.24
+  },
+  {
+    "station": "Mairie De Montreuil",
+    "reseau": "Métro",
+    "ville": "Montreuil",
+    "trafic_fin": 6158487,
+    "trafic_debut": 7335865,
+    "variation": -1177378,
+    "variation_pct": -16.05
+  },
+  {
+    "station": "Nation-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 3492188,
+    "trafic_debut": 4171797,
+    "variation": -679609,
+    "variation_pct": -16.29
+  },
+  {
+    "station": "La Varenne-Chennevieres",
+    "reseau": "Rer",
+    "ville": "Saint-Maur Des Fossés",
+    "trafic_fin": 1552324,
+    "trafic_debut": 1860491,
+    "variation": -308167,
+    "variation_pct": -16.56
+  },
+  {
+    "station": "Fontenay-Sous-Bois",
+    "reseau": "Rer",
+    "ville": "Fontenay-Sous-Bois",
+    "trafic_fin": 2121720,
+    "trafic_debut": 2554932,
+    "variation": -433212,
+    "variation_pct": -16.96
+  },
+  {
+    "station": "Nanterre-Ville",
+    "reseau": "Rer",
+    "ville": "Nanterre",
+    "trafic_fin": 2993230,
+    "trafic_debut": 3609052,
+    "variation": -615822,
+    "variation_pct": -17.06
+  },
+  {
+    "station": "Assemblee Nationale",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 611512,
+    "trafic_debut": 739282,
+    "variation": -127770,
+    "variation_pct": -17.28
+  },
+  {
+    "station": "Vincennes",
+    "reseau": "Rer",
+    "ville": "Vincennes",
+    "trafic_fin": 5523693,
+    "trafic_debut": 6718268,
+    "variation": -1194575,
+    "variation_pct": -17.78
+  },
+  {
+    "station": "Basilique De Saint-Denis",
+    "reseau": "Métro",
+    "ville": "Saint Denis",
+    "trafic_fin": 3991395,
+    "trafic_debut": 4857996,
+    "variation": -866601,
+    "variation_pct": -17.84
+  },
+  {
+    "station": "La Courneuve-8 Mai 1945",
+    "reseau": "Métro",
+    "ville": "La Courneuve",
+    "trafic_fin": 4924444,
+    "trafic_debut": 6013067,
+    "variation": -1088623,
+    "variation_pct": -18.1
+  },
+  {
+    "station": "Champigny",
+    "reseau": "Rer",
+    "ville": "Saint-Maur Des Fossés",
+    "trafic_fin": 2833616,
+    "trafic_debut": 3461601,
+    "variation": -627985,
+    "variation_pct": -18.14
+  },
+  {
+    "station": "Porte Des Lilas",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3105016,
+    "trafic_debut": 3803232,
+    "variation": -698216,
+    "variation_pct": -18.36
+  },
+  {
+    "station": "Les Agnettes",
+    "reseau": "Métro",
+    "ville": "Asnières Sur Seine",
+    "trafic_fin": 1890356,
+    "trafic_debut": 2323166,
+    "variation": -432810,
+    "variation_pct": -18.63
+  },
+  {
+    "station": "Pont Neuf",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1188930,
+    "trafic_debut": 1466310,
+    "variation": -277380,
+    "variation_pct": -18.92
+  },
+  {
+    "station": "Richard Lenoir",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1544636,
+    "trafic_debut": 1906906,
+    "variation": -362270,
+    "variation_pct": -19.0
+  },
+  {
+    "station": "Saint-Denis-Porte De Paris",
+    "reseau": "Métro",
+    "ville": "Saint Denis",
+    "trafic_fin": 3355836,
+    "trafic_debut": 4179663,
+    "variation": -823827,
+    "variation_pct": -19.71
+  },
+  {
+    "station": "Havre-Caumartin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5894982,
+    "trafic_debut": 7356084,
+    "variation": -1461102,
+    "variation_pct": -19.86
+  },
+  {
+    "station": "Fontenay-Aux-Roses",
+    "reseau": "Rer",
+    "ville": "Fontenay Aux Roses",
+    "trafic_fin": 888408,
+    "trafic_debut": 1115170,
+    "variation": -226762,
+    "variation_pct": -20.33
+  },
+  {
+    "station": "Rue De La Pompe",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2449458,
+    "trafic_debut": 3082105,
+    "variation": -632647,
+    "variation_pct": -20.53
+  },
+  {
+    "station": "Reuilly-Diderot",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4580091,
+    "trafic_debut": 5765809,
+    "variation": -1185718,
+    "variation_pct": -20.56
+  },
+  {
+    "station": "Joinville-Le-Pont",
+    "reseau": "Rer",
+    "ville": "Joinville-Le-Pont",
+    "trafic_fin": 3034093,
+    "trafic_debut": 3823443,
+    "variation": -789350,
+    "variation_pct": -20.65
+  },
+  {
+    "station": "Campo-Formio",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1016150,
+    "trafic_debut": 1281234,
+    "variation": -265084,
+    "variation_pct": -20.69
+  },
+  {
+    "station": "Robinson",
+    "reseau": "Rer",
+    "ville": "Sceaux",
+    "trafic_fin": 1591739,
+    "trafic_debut": 2007606,
+    "variation": -415867,
+    "variation_pct": -20.71
+  },
+  {
+    "station": "Bagneux",
+    "reseau": "Rer",
+    "ville": "Cachan",
+    "trafic_fin": 1742783,
+    "trafic_debut": 2198203,
+    "variation": -455420,
+    "variation_pct": -20.72
+  },
+  {
+    "station": "Louvre",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1869612,
+    "trafic_debut": 2366043,
+    "variation": -496431,
+    "variation_pct": -20.98
+  },
+  {
+    "station": "Fort D'Aubervilliers",
+    "reseau": "Métro",
+    "ville": "Aubervilliers",
+    "trafic_fin": 3103518,
+    "trafic_debut": 3928197,
+    "variation": -824679,
+    "variation_pct": -20.99
+  },
+  {
+    "station": "Gare De Lyon",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 28640475,
+    "trafic_debut": 36352115,
+    "variation": -7711640,
+    "variation_pct": -21.21
+  },
+  {
+    "station": "Exelmans",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1607223,
+    "trafic_debut": 2044451,
+    "variation": -437228,
+    "variation_pct": -21.39
+  },
+  {
+    "station": "Arcueil-Cachan",
+    "reseau": "Rer",
+    "ville": "Arcueil",
+    "trafic_fin": 2620746,
+    "trafic_debut": 3343757,
+    "variation": -723011,
+    "variation_pct": -21.62
+  },
+  {
+    "station": "Pre-Saint-Gervais",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 282626,
+    "trafic_debut": 360890,
+    "variation": -78264,
+    "variation_pct": -21.69
+  },
+  {
+    "station": "Bussy-Saint-Georges",
+    "reseau": "Rer",
+    "ville": "Bussy-Saint-Georges",
+    "trafic_fin": 2338585,
+    "trafic_debut": 2987714,
+    "variation": -649129,
+    "variation_pct": -21.73
+  },
+  {
+    "station": "Pyramides",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3962698,
+    "trafic_debut": 5070872,
+    "variation": -1108174,
+    "variation_pct": -21.85
+  },
+  {
+    "station": "Le Vesinet-Centre",
+    "reseau": "Rer",
+    "ville": "Le Vésinet",
+    "trafic_fin": 974465,
+    "trafic_debut": 1248923,
+    "variation": -274458,
+    "variation_pct": -21.98
+  },
+  {
+    "station": "Val De Fontenay",
+    "reseau": "Rer",
+    "ville": "Fontenay-Sous-Bois",
+    "trafic_fin": 10096433,
+    "trafic_debut": 12969924,
+    "variation": -2873491,
+    "variation_pct": -22.16
+  },
+  {
+    "station": "Malakoff-Rue Etienne Dolet",
+    "reseau": "Métro",
+    "ville": "Malakoff",
+    "trafic_fin": 1450451,
+    "trafic_debut": 1871202,
+    "variation": -420751,
+    "variation_pct": -22.49
+  },
+  {
+    "station": "Saint-Maur-Creteil",
+    "reseau": "Rer",
+    "ville": "Saint-Maur Des Fossés",
+    "trafic_fin": 2762895,
+    "trafic_debut": 3564563,
+    "variation": -801668,
+    "variation_pct": -22.49
+  },
+  {
+    "station": "Creteil-Pointe Du Lac",
+    "reseau": "Métro",
+    "ville": "Créteil",
+    "trafic_fin": 2114438,
+    "trafic_debut": 2729376,
+    "variation": -614938,
+    "variation_pct": -22.53
+  },
+  {
+    "station": "Chevaleret",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2748696,
+    "trafic_debut": 3550425,
+    "variation": -801729,
+    "variation_pct": -22.58
+  },
+  {
+    "station": "Hoche",
+    "reseau": "Métro",
+    "ville": "Pantin",
+    "trafic_fin": 3928404,
+    "trafic_debut": 5085421,
+    "variation": -1157017,
+    "variation_pct": -22.75
+  },
+  {
+    "station": "Villejuif-Leo Lagrange",
+    "reseau": "Métro",
+    "ville": "Villejuif",
+    "trafic_fin": 1952627,
+    "trafic_debut": 2529256,
+    "variation": -576629,
+    "variation_pct": -22.8
+  },
+  {
+    "station": "Porte De Vincennes",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5446602,
+    "trafic_debut": 7058223,
+    "variation": -1611621,
+    "variation_pct": -22.83
+  },
+  {
+    "station": "Villejuif-Paul Vaillant-Couturier",
+    "reseau": "Métro",
+    "ville": "Villejuif",
+    "trafic_fin": 1764879,
+    "trafic_debut": 2297351,
+    "variation": -532472,
+    "variation_pct": -23.18
+  },
+  {
+    "station": "Commerce",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2212666,
+    "trafic_debut": 2885201,
+    "variation": -672535,
+    "variation_pct": -23.31
+  },
+  {
+    "station": "Saint-Ambroise",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2158466,
+    "trafic_debut": 2820580,
+    "variation": -662114,
+    "variation_pct": -23.47
+  },
+  {
+    "station": "Oberkampf",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3205110,
+    "trafic_debut": 4192585,
+    "variation": -987475,
+    "variation_pct": -23.55
+  },
+  {
+    "station": "Gare De L'Est",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 15538471,
+    "trafic_debut": 20373189,
+    "variation": -4834718,
+    "variation_pct": -23.73
+  },
+  {
+    "station": "Madeleine",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5330928,
+    "trafic_debut": 6992609,
+    "variation": -1661681,
+    "variation_pct": -23.76
+  },
+  {
+    "station": "Sceaux",
+    "reseau": "Rer",
+    "ville": "Sceaux",
+    "trafic_fin": 538058,
+    "trafic_debut": 706968,
+    "variation": -168910,
+    "variation_pct": -23.89
+  },
+  {
+    "station": "Aubervilliers-Pantin-Quatre Chemins",
+    "reseau": "Métro",
+    "ville": "Aubervilliers",
+    "trafic_fin": 5616435,
+    "trafic_debut": 7381123,
+    "variation": -1764688,
+    "variation_pct": -23.91
+  },
+  {
+    "station": "Le Parc De Saint-Maur",
+    "reseau": "Rer",
+    "ville": "Saint-Maur Des Fossés",
+    "trafic_fin": 1617366,
+    "trafic_debut": 2125885,
+    "variation": -508519,
+    "variation_pct": -23.92
+  },
+  {
+    "station": "Villejuif-Louis Aragon",
+    "reseau": "Métro",
+    "ville": "Villejuif",
+    "trafic_fin": 5218070,
+    "trafic_debut": 6865612,
+    "variation": -1647542,
+    "variation_pct": -24.0
+  },
+  {
+    "station": "Massy-Palaiseau",
+    "reseau": "Rer",
+    "ville": "Massy",
+    "trafic_fin": 6819340,
+    "trafic_debut": 8989578,
+    "variation": -2170238,
+    "variation_pct": -24.14
+  },
+  {
+    "station": "La Muette",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3010370,
+    "trafic_debut": 3977748,
+    "variation": -967378,
+    "variation_pct": -24.32
+  },
+  {
+    "station": "Laumiere",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3258568,
+    "trafic_debut": 4311908,
+    "variation": -1053340,
+    "variation_pct": -24.43
+  },
+  {
+    "station": "Duroc",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2645064,
+    "trafic_debut": 3509866,
+    "variation": -864802,
+    "variation_pct": -24.64
+  },
+  {
+    "station": "Place Des Fetes",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2318764,
+    "trafic_debut": 3078947,
+    "variation": -760183,
+    "variation_pct": -24.69
+  },
+  {
+    "station": "Eglise De Pantin",
+    "reseau": "Métro",
+    "ville": "Pantin",
+    "trafic_fin": 2832467,
+    "trafic_debut": 3769284,
+    "variation": -936817,
+    "variation_pct": -24.85
+  },
+  {
+    "station": "Chardon-Lagache",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 482053,
+    "trafic_debut": 642202,
+    "variation": -160149,
+    "variation_pct": -24.94
+  },
+  {
+    "station": "Saint-Germain-En-Laye",
+    "reseau": "Rer",
+    "ville": "Saint-Germain-En-Laye",
+    "trafic_fin": 3337962,
+    "trafic_debut": 4454977,
+    "variation": -1117015,
+    "variation_pct": -25.07
+  },
+  {
+    "station": "Ranelagh",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1779206,
+    "trafic_debut": 2380218,
+    "variation": -601012,
+    "variation_pct": -25.25
+  },
+  {
+    "station": "Torcy",
+    "reseau": "Rer",
+    "ville": "Torcy",
+    "trafic_fin": 3091308,
+    "trafic_debut": 4141694,
+    "variation": -1050386,
+    "variation_pct": -25.36
+  },
+  {
+    "station": "La Croix De Berny",
+    "reseau": "Rer",
+    "ville": "Antony",
+    "trafic_fin": 2357629,
+    "trafic_debut": 3158806,
+    "variation": -801177,
+    "variation_pct": -25.36
+  },
+  {
+    "station": "Cite Universitaire",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 5144113,
+    "trafic_debut": 6911244,
+    "variation": -1767131,
+    "variation_pct": -25.57
+  },
+  {
+    "station": "Sully-Morland",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1124169,
+    "trafic_debut": 1513782,
+    "variation": -389613,
+    "variation_pct": -25.74
+  },
+  {
+    "station": "Vaneau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 725826,
+    "trafic_debut": 980057,
+    "variation": -254231,
+    "variation_pct": -25.94
+  },
+  {
+    "station": "Gare De Lyon-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 27505309,
+    "trafic_debut": 37192652,
+    "variation": -9687343,
+    "variation_pct": -26.05
+  },
+  {
+    "station": "Porte De La Villette",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2706288,
+    "trafic_debut": 3661072,
+    "variation": -954784,
+    "variation_pct": -26.08
+  },
+  {
+    "station": "Buzenval",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1448855,
+    "trafic_debut": 1963737,
+    "variation": -514882,
+    "variation_pct": -26.22
+  },
+  {
+    "station": "Saint-Marcel",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1666744,
+    "trafic_debut": 2260458,
+    "variation": -593714,
+    "variation_pct": -26.27
+  },
+  {
+    "station": "Europe",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1106459,
+    "trafic_debut": 1501598,
+    "variation": -395139,
+    "variation_pct": -26.31
+  },
+  {
+    "station": "Victor Hugo",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2801041,
+    "trafic_debut": 3802054,
+    "variation": -1001013,
+    "variation_pct": -26.33
+  },
+  {
+    "station": "Falguiere",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 650291,
+    "trafic_debut": 884202,
+    "variation": -233911,
+    "variation_pct": -26.45
+  },
+  {
+    "station": "Porte De Vanves",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3395358,
+    "trafic_debut": 4619691,
+    "variation": -1224333,
+    "variation_pct": -26.5
+  },
+  {
+    "station": "Olympiades",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5214595,
+    "trafic_debut": 7103304,
+    "variation": -1888709,
+    "variation_pct": -26.59
+  },
+  {
+    "station": "Mirabeau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1001302,
+    "trafic_debut": 1366605,
+    "variation": -365303,
+    "variation_pct": -26.73
+  },
+  {
+    "station": "Saint-Denis-Universite",
+    "reseau": "Métro",
+    "ville": "Saint Denis",
+    "trafic_fin": 3569990,
+    "trafic_debut": 4875315,
+    "variation": -1305325,
+    "variation_pct": -26.77
+  },
+  {
+    "station": "La Chapelle",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4855531,
+    "trafic_debut": 6630341,
+    "variation": -1774810,
+    "variation_pct": -26.77
+  },
+  {
+    "station": "Lognes",
+    "reseau": "Rer",
+    "ville": "Lognes",
+    "trafic_fin": 1169619,
+    "trafic_debut": 1600341,
+    "variation": -430722,
+    "variation_pct": -26.91
+  },
+  {
+    "station": "Orsay-Ville",
+    "reseau": "Rer",
+    "ville": "Orsay",
+    "trafic_fin": 1776712,
+    "trafic_debut": 2431429,
+    "variation": -654717,
+    "variation_pct": -26.93
+  },
+  {
+    "station": "Front Populaire",
+    "reseau": "Métro",
+    "ville": "Saint Denis / Aubervilliers",
+    "trafic_fin": 1948542,
+    "trafic_debut": 2672036,
+    "variation": -723494,
+    "variation_pct": -27.08
+  },
+  {
+    "station": "Saint-Placide",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2391205,
+    "trafic_debut": 3281669,
+    "variation": -890464,
+    "variation_pct": -27.13
+  },
+  {
+    "station": "Le Peletier",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1677832,
+    "trafic_debut": 2304258,
+    "variation": -626426,
+    "variation_pct": -27.19
+  },
+  {
+    "station": "Porte De Saint-Ouen",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2710638,
+    "trafic_debut": 3725695,
+    "variation": -1015057,
+    "variation_pct": -27.24
+  },
+  {
+    "station": "Nanterre-Prefecture",
+    "reseau": "Rer",
+    "ville": "Nanterre",
+    "trafic_fin": 16665520,
+    "trafic_debut": 22934672,
+    "variation": -6269152,
+    "variation_pct": -27.33
+  },
+  {
+    "station": "Charenton-Ecoles",
+    "reseau": "Métro",
+    "ville": "Charenton",
+    "trafic_fin": 2164023,
+    "trafic_debut": 2979524,
+    "variation": -815501,
+    "variation_pct": -27.37
+  },
+  {
+    "station": "Couronnes",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2151515,
+    "trafic_debut": 2965420,
+    "variation": -813905,
+    "variation_pct": -27.45
+  },
+  {
+    "station": "Eglise D'Auteuil",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 124941,
+    "trafic_debut": 172812,
+    "variation": -47871,
+    "variation_pct": -27.7
+  },
+  {
+    "station": "Gabriel Peri",
+    "reseau": "Métro",
+    "ville": "Asnières",
+    "trafic_fin": 3790573,
+    "trafic_debut": 5245603,
+    "variation": -1455030,
+    "variation_pct": -27.74
+  },
+  {
+    "station": "Pierre Curie",
+    "reseau": "Métro",
+    "ville": "Ivry",
+    "trafic_fin": 1100552,
+    "trafic_debut": 1523465,
+    "variation": -422913,
+    "variation_pct": -27.76
+  },
+  {
+    "station": "Saint-Lazare",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 33128384,
+    "trafic_debut": 45879586,
+    "variation": -12751202,
+    "variation_pct": -27.79
+  },
+  {
+    "station": "Bel Air",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1605573,
+    "trafic_debut": 2223888,
+    "variation": -618315,
+    "variation_pct": -27.8
+  },
+  {
+    "station": "Michel-Ange-Auteuil",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1512050,
+    "trafic_debut": 2096180,
+    "variation": -584130,
+    "variation_pct": -27.87
+  },
+  {
+    "station": "Volontaires",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1734848,
+    "trafic_debut": 2405459,
+    "variation": -670611,
+    "variation_pct": -27.88
+  },
+  {
+    "station": "Boucicaut",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2288055,
+    "trafic_debut": 3172612,
+    "variation": -884557,
+    "variation_pct": -27.88
+  },
+  {
+    "station": "Pere Lachaise",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3465307,
+    "trafic_debut": 4808099,
+    "variation": -1342792,
+    "variation_pct": -27.93
+  },
+  {
+    "station": "Maraichers",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1994064,
+    "trafic_debut": 2769540,
+    "variation": -775476,
+    "variation_pct": -28.0
+  },
+  {
+    "station": "Corentin Celton",
+    "reseau": "Métro",
+    "ville": "Issy Les Moulineaux",
+    "trafic_fin": 2504682,
+    "trafic_debut": 3486870,
+    "variation": -982188,
+    "variation_pct": -28.17
+  },
+  {
+    "station": "Ourcq",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2862337,
+    "trafic_debut": 3985487,
+    "variation": -1123150,
+    "variation_pct": -28.18
+  },
+  {
+    "station": "Plaisance",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3521753,
+    "trafic_debut": 4903776,
+    "variation": -1382023,
+    "variation_pct": -28.18
+  },
+  {
+    "station": "Notre-Dame-Des-Champs",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1487256,
+    "trafic_debut": 2074698,
+    "variation": -587442,
+    "variation_pct": -28.31
+  },
+  {
+    "station": "Porte De Bagnolet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3085790,
+    "trafic_debut": 4305206,
+    "variation": -1219416,
+    "variation_pct": -28.32
+  },
+  {
+    "station": "Boulogne-Jean Jaures",
+    "reseau": "Métro",
+    "ville": "Boulogne Billancourt",
+    "trafic_fin": 2700354,
+    "trafic_debut": 3767032,
+    "variation": -1066678,
+    "variation_pct": -28.32
+  },
+  {
+    "station": "Rue Des Boulets",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1832442,
+    "trafic_debut": 2561884,
+    "variation": -729442,
+    "variation_pct": -28.47
+  },
+  {
+    "station": "Croix De Chavaux",
+    "reseau": "Métro",
+    "ville": "Montreuil",
+    "trafic_fin": 3729545,
+    "trafic_debut": 5215902,
+    "variation": -1486357,
+    "variation_pct": -28.5
+  },
+  {
+    "station": "Chatou-Croissy",
+    "reseau": "Rer",
+    "ville": "Chatou",
+    "trafic_fin": 1578758,
+    "trafic_debut": 2209283,
+    "variation": -630525,
+    "variation_pct": -28.54
+  },
+  {
+    "station": "Monceau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1148677,
+    "trafic_debut": 1608558,
+    "variation": -459881,
+    "variation_pct": -28.59
+  },
+  {
+    "station": "Porte De Charenton",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1529778,
+    "trafic_debut": 2151353,
+    "variation": -621575,
+    "variation_pct": -28.89
+  },
+  {
+    "station": "Avenue Emile Zola",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1041233,
+    "trafic_debut": 1466777,
+    "variation": -425544,
+    "variation_pct": -29.01
+  },
+  {
+    "station": "Picpus",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 931602,
+    "trafic_debut": 1313242,
+    "variation": -381640,
+    "variation_pct": -29.06
+  },
+  {
+    "station": "Tuileries",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1859552,
+    "trafic_debut": 2622025,
+    "variation": -762473,
+    "variation_pct": -29.08
+  },
+  {
+    "station": "Rennes",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 861334,
+    "trafic_debut": 1218261,
+    "variation": -356927,
+    "variation_pct": -29.3
+  },
+  {
+    "station": "Pont Marie",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1101482,
+    "trafic_debut": 1558885,
+    "variation": -457403,
+    "variation_pct": -29.34
+  },
+  {
+    "station": "Pont De Neuilly",
+    "reseau": "Métro",
+    "ville": "Neuilly Sur Seine",
+    "trafic_fin": 4809503,
+    "trafic_debut": 6815851,
+    "variation": -2006348,
+    "variation_pct": -29.44
+  },
+  {
+    "station": "Chemin Vert",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1018958,
+    "trafic_debut": 1445627,
+    "variation": -426669,
+    "variation_pct": -29.51
+  },
+  {
+    "station": "Saint-Francois-Xavier",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1213378,
+    "trafic_debut": 1725103,
+    "variation": -511725,
+    "variation_pct": -29.66
+  },
+  {
+    "station": "Gentilly",
+    "reseau": "Rer",
+    "ville": "Gentilly",
+    "trafic_fin": 1521999,
+    "trafic_debut": 2165738,
+    "variation": -643739,
+    "variation_pct": -29.72
+  },
+  {
+    "station": "Bourg-La-Reine",
+    "reseau": "Rer",
+    "ville": "Bourg La Reine",
+    "trafic_fin": 3134620,
+    "trafic_debut": 4462976,
+    "variation": -1328356,
+    "variation_pct": -29.76
+  },
+  {
+    "station": "Porte Dauphine",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2021656,
+    "trafic_debut": 2879755,
+    "variation": -858099,
+    "variation_pct": -29.8
+  },
+  {
+    "station": "Temple",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 891858,
+    "trafic_debut": 1270793,
+    "variation": -378935,
+    "variation_pct": -29.82
+  },
+  {
+    "station": "Bercy",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3884212,
+    "trafic_debut": 5544847,
+    "variation": -1660635,
+    "variation_pct": -29.95
+  },
+  {
+    "station": "Mairie De Montrouge",
+    "reseau": "Métro",
+    "ville": "Montrouge",
+    "trafic_fin": 4316647,
+    "trafic_debut": 6164559,
+    "variation": -1847912,
+    "variation_pct": -29.98
+  },
+  {
+    "station": "Lourmel",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1696432,
+    "trafic_debut": 2423494,
+    "variation": -727062,
+    "variation_pct": -30.0
+  },
+  {
+    "station": "Saint-Maur",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2004445,
+    "trafic_debut": 2863984,
+    "variation": -859539,
+    "variation_pct": -30.01
+  },
+  {
+    "station": "Michel Bizot",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1403416,
+    "trafic_debut": 2006980,
+    "variation": -603564,
+    "variation_pct": -30.07
+  },
+  {
+    "station": "Argentine",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2079212,
+    "trafic_debut": 2975436,
+    "variation": -896224,
+    "variation_pct": -30.12
+  },
+  {
+    "station": "Telegraphe",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1636898,
+    "trafic_debut": 2342747,
+    "variation": -705849,
+    "variation_pct": -30.13
+  },
+  {
+    "station": "Faidherbe-Chaligny",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2190416,
+    "trafic_debut": 3134776,
+    "variation": -944360,
+    "variation_pct": -30.13
+  },
+  {
+    "station": "Avron",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1345521,
+    "trafic_debut": 1925980,
+    "variation": -580459,
+    "variation_pct": -30.14
+  },
+  {
+    "station": "Botzaris",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 669323,
+    "trafic_debut": 958552,
+    "variation": -289229,
+    "variation_pct": -30.17
+  },
+  {
+    "station": "Raspail",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1238357,
+    "trafic_debut": 1773665,
+    "variation": -535308,
+    "variation_pct": -30.18
+  },
+  {
+    "station": "Saint-Paul",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4295823,
+    "trafic_debut": 6158849,
+    "variation": -1863026,
+    "variation_pct": -30.25
+  },
+  {
+    "station": "Stalingrad",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4924583,
+    "trafic_debut": 7063687,
+    "variation": -2139104,
+    "variation_pct": -30.28
+  },
+  {
+    "station": "Noisy-Le-Grand-Mont D'Est",
+    "reseau": "Rer",
+    "ville": "Noisy-Le-Grand",
+    "trafic_fin": 5477236,
+    "trafic_debut": 7862183,
+    "variation": -2384947,
+    "variation_pct": -30.33
+  },
+  {
+    "station": "Breguet-Sabin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1490160,
+    "trafic_debut": 2139259,
+    "variation": -649099,
+    "variation_pct": -30.34
+  },
+  {
+    "station": "Philippe Auguste",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1262653,
+    "trafic_debut": 1812544,
+    "variation": -549891,
+    "variation_pct": -30.34
+  },
+  {
+    "station": "Jasmin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1418238,
+    "trafic_debut": 2037263,
+    "variation": -619025,
+    "variation_pct": -30.39
+  },
+  {
+    "station": "Saint-Philippe-Du-Roule",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1935004,
+    "trafic_debut": 2782782,
+    "variation": -847778,
+    "variation_pct": -30.47
+  },
+  {
+    "station": "Creteil-L'Echat",
+    "reseau": "Métro",
+    "ville": "Créteil",
+    "trafic_fin": 1660120,
+    "trafic_debut": 2388835,
+    "variation": -728715,
+    "variation_pct": -30.51
+  },
+  {
+    "station": "Porte Doree",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1918182,
+    "trafic_debut": 2760380,
+    "variation": -842198,
+    "variation_pct": -30.51
+  },
+  {
+    "station": "Creteil-Universite",
+    "reseau": "Métro",
+    "ville": "Créteil",
+    "trafic_fin": 2496595,
+    "trafic_debut": 3598231,
+    "variation": -1101636,
+    "variation_pct": -30.62
+  },
+  {
+    "station": "Chatillon-Montrouge",
+    "reseau": "Métro",
+    "ville": "Chatillon",
+    "trafic_fin": 5034012,
+    "trafic_debut": 7274236,
+    "variation": -2240224,
+    "variation_pct": -30.8
+  },
+  {
+    "station": "Pernety",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2173567,
+    "trafic_debut": 3151413,
+    "variation": -977846,
+    "variation_pct": -31.03
+  },
+  {
+    "station": "Les Sablons",
+    "reseau": "Métro",
+    "ville": "Neuilly Sur Seine",
+    "trafic_fin": 3954920,
+    "trafic_debut": 5740806,
+    "variation": -1785886,
+    "variation_pct": -31.11
+  },
+  {
+    "station": "Pont De Sevres",
+    "reseau": "Métro",
+    "ville": "Boulogne Billancourt",
+    "trafic_fin": 3430203,
+    "trafic_debut": 4980193,
+    "variation": -1549990,
+    "variation_pct": -31.12
+  },
+  {
+    "station": "Segur",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1100151,
+    "trafic_debut": 1597696,
+    "variation": -497545,
+    "variation_pct": -31.14
+  },
+  {
+    "station": "Pereire",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3130190,
+    "trafic_debut": 4547754,
+    "variation": -1417564,
+    "variation_pct": -31.17
+  },
+  {
+    "station": "Nation",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 6050797,
+    "trafic_debut": 8792715,
+    "variation": -2741918,
+    "variation_pct": -31.18
+  },
+  {
+    "station": "Port Royal",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 2327686,
+    "trafic_debut": 3384237,
+    "variation": -1056551,
+    "variation_pct": -31.22
+  },
+  {
+    "station": "Mabillon",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1195051,
+    "trafic_debut": 1738843,
+    "variation": -543792,
+    "variation_pct": -31.27
+  },
+  {
+    "station": "Buttes-Chaumont",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 358301,
+    "trafic_debut": 521634,
+    "variation": -163333,
+    "variation_pct": -31.31
+  },
+  {
+    "station": "Rueil-Malmaison",
+    "reseau": "Rer",
+    "ville": "Rueil-Malmaison",
+    "trafic_fin": 4247217,
+    "trafic_debut": 6183873,
+    "variation": -1936656,
+    "variation_pct": -31.32
+  },
+  {
+    "station": "Pyrenees",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2288587,
+    "trafic_debut": 3335906,
+    "variation": -1047319,
+    "variation_pct": -31.4
+  },
+  {
+    "station": "Voltaire",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3454006,
+    "trafic_debut": 5036297,
+    "variation": -1582291,
+    "variation_pct": -31.42
+  },
+  {
+    "station": "Daumesnil",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3634023,
+    "trafic_debut": 5316753,
+    "variation": -1682730,
+    "variation_pct": -31.65
+  },
+  {
+    "station": "Cardinal Lemoine",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1121854,
+    "trafic_debut": 1642759,
+    "variation": -520905,
+    "variation_pct": -31.71
+  },
+  {
+    "station": "Les Courtilles",
+    "reseau": "Métro",
+    "ville": "Asnières Sur Seine",
+    "trafic_fin": 2802689,
+    "trafic_debut": 4103831,
+    "variation": -1301142,
+    "variation_pct": -31.71
+  },
+  {
+    "station": "Quai De La Gare",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1735465,
+    "trafic_debut": 2544008,
+    "variation": -808543,
+    "variation_pct": -31.78
+  },
+  {
+    "station": "Saint-Sebastien-Froissart",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1151192,
+    "trafic_debut": 1688254,
+    "variation": -537062,
+    "variation_pct": -31.81
+  },
+  {
+    "station": "Nanterre-Universite",
+    "reseau": "Rer",
+    "ville": "Nanterre",
+    "trafic_fin": 3069010,
+    "trafic_debut": 4501642,
+    "variation": -1432632,
+    "variation_pct": -31.82
+  },
+  {
+    "station": "Boulogne-Pont De Saint-Cloud",
+    "reseau": "Métro",
+    "ville": "Boulogne Billancourt",
+    "trafic_fin": 2182738,
+    "trafic_debut": 3202618,
+    "variation": -1019880,
+    "variation_pct": -31.85
+  },
+  {
+    "station": "Berault",
+    "reseau": "Métro",
+    "ville": "Vincennes",
+    "trafic_fin": 2106827,
+    "trafic_debut": 3094974,
+    "variation": -988147,
+    "variation_pct": -31.93
+  },
+  {
+    "station": "Simplon",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2056501,
+    "trafic_debut": 3021317,
+    "variation": -964816,
+    "variation_pct": -31.93
+  },
+  {
+    "station": "Vaugirard",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2482886,
+    "trafic_debut": 3648085,
+    "variation": -1165199,
+    "variation_pct": -31.94
+  },
+  {
+    "station": "Tolbiac",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2287918,
+    "trafic_debut": 3363265,
+    "variation": -1075347,
+    "variation_pct": -31.97
+  },
+  {
+    "station": "Laplace",
+    "reseau": "Rer",
+    "ville": "Arcueil",
+    "trafic_fin": 2414948,
+    "trafic_debut": 3552088,
+    "variation": -1137140,
+    "variation_pct": -32.01
+  },
+  {
+    "station": "Le Kremlin-Bicetre",
+    "reseau": "Métro",
+    "ville": "Kremlin-Bicêtre",
+    "trafic_fin": 2925325,
+    "trafic_debut": 4307422,
+    "variation": -1382097,
+    "variation_pct": -32.09
+  },
+  {
+    "station": "Chateau-Landon",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1140353,
+    "trafic_debut": 1679432,
+    "variation": -539079,
+    "variation_pct": -32.1
+  },
+  {
+    "station": "Michel-Ange-Molitor",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1420552,
+    "trafic_debut": 2093279,
+    "variation": -672727,
+    "variation_pct": -32.14
+  },
+  {
+    "station": "Jacques Bonsergent",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1743989,
+    "trafic_debut": 2569940,
+    "variation": -825951,
+    "variation_pct": -32.14
+  },
+  {
+    "station": "Gare Du Nord",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 34503097,
+    "trafic_debut": 50872319,
+    "variation": -16369222,
+    "variation_pct": -32.18
+  },
+  {
+    "station": "Notre-Dame-De-Lorette",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1893828,
+    "trafic_debut": 2794182,
+    "variation": -900354,
+    "variation_pct": -32.22
+  },
+  {
+    "station": "Iena",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1646925,
+    "trafic_debut": 2430271,
+    "variation": -783346,
+    "variation_pct": -32.23
+  },
+  {
+    "station": "Le Vesinet-Le Pecq",
+    "reseau": "Rer",
+    "ville": "Le Vésinet",
+    "trafic_fin": 1436318,
+    "trafic_debut": 2122393,
+    "variation": -686075,
+    "variation_pct": -32.33
+  },
+  {
+    "station": "Liege",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1143956,
+    "trafic_debut": 1690807,
+    "variation": -546851,
+    "variation_pct": -32.34
+  },
+  {
+    "station": "Gambetta",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4796724,
+    "trafic_debut": 7095196,
+    "variation": -2298472,
+    "variation_pct": -32.39
+  },
+  {
+    "station": "Palaiseau",
+    "reseau": "Rer",
+    "ville": "Palaiseau",
+    "trafic_fin": 694838,
+    "trafic_debut": 1028405,
+    "variation": -333567,
+    "variation_pct": -32.44
+  },
+  {
+    "station": "Convention",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3734750,
+    "trafic_debut": 5533112,
+    "variation": -1798362,
+    "variation_pct": -32.5
+  },
+  {
+    "station": "Jussieu",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2889642,
+    "trafic_debut": 4282997,
+    "variation": -1393355,
+    "variation_pct": -32.53
+  },
+  {
+    "station": "Ecole Veterinaire De Maisons-Alfort",
+    "reseau": "Métro",
+    "ville": "Maisons -Alfort",
+    "trafic_fin": 2269487,
+    "trafic_debut": 3367371,
+    "variation": -1097884,
+    "variation_pct": -32.6
+  },
+  {
+    "station": "Saint-Augustin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1934106,
+    "trafic_debut": 2872445,
+    "variation": -938339,
+    "variation_pct": -32.67
+  },
+  {
+    "station": "Reaumur-Sebastopol",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3579544,
+    "trafic_debut": 5317006,
+    "variation": -1737462,
+    "variation_pct": -32.68
+  },
+  {
+    "station": "Charonne",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2705320,
+    "trafic_debut": 4020524,
+    "variation": -1315204,
+    "variation_pct": -32.71
+  },
+  {
+    "station": "Gare Du Nord-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 32102825,
+    "trafic_debut": 47738502,
+    "variation": -15635677,
+    "variation_pct": -32.75
+  },
+  {
+    "station": "Montparnasse-Bienvenue",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 20407224,
+    "trafic_debut": 30359225,
+    "variation": -9952001,
+    "variation_pct": -32.78
+  },
+  {
+    "station": "Les Gobelins",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2365942,
+    "trafic_debut": 3520605,
+    "variation": -1154663,
+    "variation_pct": -32.8
+  },
+  {
+    "station": "Alexandre Dumas",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2476608,
+    "trafic_debut": 3685441,
+    "variation": -1208833,
+    "variation_pct": -32.8
+  },
+  {
+    "station": "Mairie D'Issy",
+    "reseau": "Métro",
+    "ville": "Issy Les Moulineaux",
+    "trafic_fin": 2874138,
+    "trafic_debut": 4279661,
+    "variation": -1405523,
+    "variation_pct": -32.84
+  },
+  {
+    "station": "Chateau D'Eau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2687103,
+    "trafic_debut": 4010100,
+    "variation": -1322997,
+    "variation_pct": -32.99
+  },
+  {
+    "station": "Gare D'Austerlitz",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 6318543,
+    "trafic_debut": 9438016,
+    "variation": -3119473,
+    "variation_pct": -33.05
+  },
+  {
+    "station": "Fontaine-Michalon",
+    "reseau": "Rer",
+    "ville": "Antony",
+    "trafic_fin": 473408,
+    "trafic_debut": 708085,
+    "variation": -234677,
+    "variation_pct": -33.14
+  },
+  {
+    "station": "Porte De Clignancourt",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5611814,
+    "trafic_debut": 8432306,
+    "variation": -2820492,
+    "variation_pct": -33.45
+  },
+  {
+    "station": "Marx Dormoy",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2425928,
+    "trafic_debut": 3645866,
+    "variation": -1219938,
+    "variation_pct": -33.46
+  },
+  {
+    "station": "Abbesses",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1513884,
+    "trafic_debut": 2276012,
+    "variation": -762128,
+    "variation_pct": -33.49
+  },
+  {
+    "station": "Porte D'Ivry",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1282199,
+    "trafic_debut": 1929011,
+    "variation": -646812,
+    "variation_pct": -33.53
+  },
+  {
+    "station": "Riquet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1588438,
+    "trafic_debut": 2391609,
+    "variation": -803171,
+    "variation_pct": -33.58
+  },
+  {
+    "station": "Gallieni",
+    "reseau": "Métro",
+    "ville": "Bagnolet",
+    "trafic_fin": 3899195,
+    "trafic_debut": 5884810,
+    "variation": -1985615,
+    "variation_pct": -33.74
+  },
+  {
+    "station": "Liberte",
+    "reseau": "Métro",
+    "ville": "Charenton",
+    "trafic_fin": 1704609,
+    "trafic_debut": 2574219,
+    "variation": -869610,
+    "variation_pct": -33.78
+  },
+  {
+    "station": "Jaures",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4055461,
+    "trafic_debut": 6133119,
+    "variation": -2077658,
+    "variation_pct": -33.88
+  },
+  {
+    "station": "Porte De Montreuil",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3067413,
+    "trafic_debut": 4647724,
+    "variation": -1580311,
+    "variation_pct": -34.0
+  },
+  {
+    "station": "Ledru-Rollin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2570283,
+    "trafic_debut": 3895615,
+    "variation": -1325332,
+    "variation_pct": -34.02
+  },
+  {
+    "station": "Marcel Sembat",
+    "reseau": "Métro",
+    "ville": "Boulogne Billancourt",
+    "trafic_fin": 3874792,
+    "trafic_debut": 5879264,
+    "variation": -2004472,
+    "variation_pct": -34.09
+  },
+  {
+    "station": "Luxembourg",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 3624948,
+    "trafic_debut": 5499946,
+    "variation": -1874998,
+    "variation_pct": -34.09
+  },
+  {
+    "station": "Les Halles",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 10623876,
+    "trafic_debut": 16128080,
+    "variation": -5504204,
+    "variation_pct": -34.13
+  },
+  {
+    "station": "Porte De Pantin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3374733,
+    "trafic_debut": 5126473,
+    "variation": -1751740,
+    "variation_pct": -34.17
+  },
+  {
+    "station": "Mairie D'Ivry",
+    "reseau": "Métro",
+    "ville": "Ivry",
+    "trafic_fin": 2042071,
+    "trafic_debut": 3102623,
+    "variation": -1060552,
+    "variation_pct": -34.18
+  },
+  {
+    "station": "Jules Joffrin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2854819,
+    "trafic_debut": 4344027,
+    "variation": -1489208,
+    "variation_pct": -34.28
+  },
+  {
+    "station": "Porte De Saint-Cloud",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3485946,
+    "trafic_debut": 5311324,
+    "variation": -1825378,
+    "variation_pct": -34.37
+  },
+  {
+    "station": "Robespierre",
+    "reseau": "Métro",
+    "ville": "Montreuil",
+    "trafic_fin": 2986308,
+    "trafic_debut": 4551649,
+    "variation": -1565341,
+    "variation_pct": -34.39
+  },
+  {
+    "station": "Creteil-Prefecture",
+    "reseau": "Métro",
+    "ville": "Créteil",
+    "trafic_fin": 3330602,
+    "trafic_debut": 5080418,
+    "variation": -1749816,
+    "variation_pct": -34.44
+  },
+  {
+    "station": "Parc De Sceaux",
+    "reseau": "Rer",
+    "ville": "Antony",
+    "trafic_fin": 383626,
+    "trafic_debut": 585494,
+    "variation": -201868,
+    "variation_pct": -34.48
+  },
+  {
+    "station": "Sevres-Babylone",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3392504,
+    "trafic_debut": 5178469,
+    "variation": -1785965,
+    "variation_pct": -34.49
+  },
+  {
+    "station": "Menilmontant",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2847264,
+    "trafic_debut": 4348973,
+    "variation": -1501709,
+    "variation_pct": -34.53
+  },
+  {
+    "station": "Porte De La Chapelle",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1866281,
+    "trafic_debut": 2853699,
+    "variation": -987418,
+    "variation_pct": -34.6
+  },
+  {
+    "station": "Poissonniere",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2306725,
+    "trafic_debut": 3528982,
+    "variation": -1222257,
+    "variation_pct": -34.63
+  },
+  {
+    "station": "George V",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3842260,
+    "trafic_debut": 5891713,
+    "variation": -2049453,
+    "variation_pct": -34.79
+  },
+  {
+    "station": "Bolivar",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 367598,
+    "trafic_debut": 564032,
+    "variation": -196434,
+    "variation_pct": -34.83
+  },
+  {
+    "station": "Censier-Daubenton",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2291843,
+    "trafic_debut": 3519746,
+    "variation": -1227903,
+    "variation_pct": -34.89
+  },
+  {
+    "station": "Pelleport",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 229524,
+    "trafic_debut": 352513,
+    "variation": -122989,
+    "variation_pct": -34.89
+  },
+  {
+    "station": "Porte D'Italie",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1507152,
+    "trafic_debut": 2316136,
+    "variation": -808984,
+    "variation_pct": -34.93
+  },
+  {
+    "station": "Ecole Militaire",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2805976,
+    "trafic_debut": 4315153,
+    "variation": -1509177,
+    "variation_pct": -34.97
+  },
+  {
+    "station": "La Fourche",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1829271,
+    "trafic_debut": 2817908,
+    "variation": -988637,
+    "variation_pct": -35.08
+  },
+  {
+    "station": "Louise Michel",
+    "reseau": "Métro",
+    "ville": "Levallois-Perret",
+    "trafic_fin": 2319185,
+    "trafic_debut": 3577070,
+    "variation": -1257885,
+    "variation_pct": -35.17
+  },
+  {
+    "station": "Chateau De Vincennes",
+    "reseau": "Métro",
+    "ville": "Vincennes",
+    "trafic_fin": 3617738,
+    "trafic_debut": 5581700,
+    "variation": -1963962,
+    "variation_pct": -35.19
+  },
+  {
+    "station": "Balard",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3236801,
+    "trafic_debut": 4994071,
+    "variation": -1757270,
+    "variation_pct": -35.19
+  },
+  {
+    "station": "Danube",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 400157,
+    "trafic_debut": 618124,
+    "variation": -217967,
+    "variation_pct": -35.26
+  },
+  {
+    "station": "Saint-Mande-Tourelle",
+    "reseau": "Métro",
+    "ville": "Saint Mandé",
+    "trafic_fin": 3944640,
+    "trafic_debut": 6099638,
+    "variation": -2154998,
+    "variation_pct": -35.33
+  },
+  {
+    "station": "Colonel Fabien",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3043606,
+    "trafic_debut": 4706560,
+    "variation": -1662954,
+    "variation_pct": -35.33
+  },
+  {
+    "station": "Saint-Sulpice",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1571987,
+    "trafic_debut": 2432844,
+    "variation": -860857,
+    "variation_pct": -35.38
+  },
+  {
+    "station": "Courcelle-Sur-Yvette",
+    "reseau": "Rer",
+    "ville": "Gif Sur Yvette",
+    "trafic_fin": 394292,
+    "trafic_debut": 610753,
+    "variation": -216461,
+    "variation_pct": -35.44
+  },
+  {
+    "station": "Saint-Remy-Les-Chevreuse",
+    "reseau": "Rer",
+    "ville": "St-Rémy-Lès-Chevreuse",
+    "trafic_fin": 628974,
+    "trafic_debut": 974338,
+    "variation": -345364,
+    "variation_pct": -35.45
+  },
+  {
+    "station": "Massy-Verrieres",
+    "reseau": "Rer",
+    "ville": "Massy",
+    "trafic_fin": 394292,
+    "trafic_debut": 611015,
+    "variation": -216723,
+    "variation_pct": -35.47
+  },
+  {
+    "station": "La Tour-Maubourg",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1361723,
+    "trafic_debut": 2110789,
+    "variation": -749066,
+    "variation_pct": -35.49
+  },
+  {
+    "station": "Quai De La Rapee",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 798728,
+    "trafic_debut": 1239904,
+    "variation": -441176,
+    "variation_pct": -35.58
+  },
+  {
+    "station": "Goncourt",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2199170,
+    "trafic_debut": 3415341,
+    "variation": -1216171,
+    "variation_pct": -35.61
+  },
+  {
+    "station": "Saint-Jacques",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1407837,
+    "trafic_debut": 2187883,
+    "variation": -780046,
+    "variation_pct": -35.65
+  },
+  {
+    "station": "Belleville",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 7314438,
+    "trafic_debut": 11402348,
+    "variation": -4087910,
+    "variation_pct": -35.85
+  },
+  {
+    "station": "Felix Faure",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1161978,
+    "trafic_debut": 1814488,
+    "variation": -652510,
+    "variation_pct": -35.96
+  },
+  {
+    "station": "Palaiseau-Villebon",
+    "reseau": "Rer",
+    "ville": "Palaiseau",
+    "trafic_fin": 591438,
+    "trafic_debut": 923579,
+    "variation": -332141,
+    "variation_pct": -35.96
+  },
+  {
+    "station": "Dugommier",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1725412,
+    "trafic_debut": 2694704,
+    "variation": -969292,
+    "variation_pct": -35.97
+  },
+  {
+    "station": "Louis Blanc",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1548029,
+    "trafic_debut": 2419456,
+    "variation": -871427,
+    "variation_pct": -36.02
+  },
+  {
+    "station": "La Motte-Picquet-Grenelle",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5117708,
+    "trafic_debut": 8000496,
+    "variation": -2882788,
+    "variation_pct": -36.03
+  },
+  {
+    "station": "Filles Du Calvaire",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1093673,
+    "trafic_debut": 1710231,
+    "variation": -616558,
+    "variation_pct": -36.05
+  },
+  {
+    "station": "Antony",
+    "reseau": "Rer",
+    "ville": "Antony",
+    "trafic_fin": 4090042,
+    "trafic_debut": 6407808,
+    "variation": -2317766,
+    "variation_pct": -36.17
+  },
+  {
+    "station": "Lamarck-Caulaincourt",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1875717,
+    "trafic_debut": 2946177,
+    "variation": -1070460,
+    "variation_pct": -36.33
+  },
+  {
+    "station": "Parmentier",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2037234,
+    "trafic_debut": 3201707,
+    "variation": -1164473,
+    "variation_pct": -36.37
+  },
+  {
+    "station": "Saint-Fargeau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 472258,
+    "trafic_debut": 742869,
+    "variation": -270611,
+    "variation_pct": -36.43
+  },
+  {
+    "station": "Bibliotheque",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 11104474,
+    "trafic_debut": 17491541,
+    "variation": -6387067,
+    "variation_pct": -36.52
+  },
+  {
+    "station": "Ternes",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2292256,
+    "trafic_debut": 3616052,
+    "variation": -1323796,
+    "variation_pct": -36.61
+  },
+  {
+    "station": "Billancourt",
+    "reseau": "Métro",
+    "ville": "Boulogne Billancourt",
+    "trafic_fin": 1967532,
+    "trafic_debut": 3105469,
+    "variation": -1137937,
+    "variation_pct": -36.64
+  },
+  {
+    "station": "Trocadero",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5284134,
+    "trafic_debut": 8351649,
+    "variation": -3067515,
+    "variation_pct": -36.73
+  },
+  {
+    "station": "La Hacquiniere",
+    "reseau": "Rer",
+    "ville": "Bures Sur Yvette",
+    "trafic_fin": 285626,
+    "trafic_debut": 451954,
+    "variation": -166328,
+    "variation_pct": -36.8
+  },
+  {
+    "station": "Montgallet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1108395,
+    "trafic_debut": 1755560,
+    "variation": -647165,
+    "variation_pct": -36.86
+  },
+  {
+    "station": "Alma-Marceau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2564842,
+    "trafic_debut": 4070093,
+    "variation": -1505251,
+    "variation_pct": -36.98
+  },
+  {
+    "station": "Corvisart",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1570331,
+    "trafic_debut": 2495811,
+    "variation": -925480,
+    "variation_pct": -37.08
+  },
+  {
+    "station": "Porte D'Orleans",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4175817,
+    "trafic_debut": 6643601,
+    "variation": -2467784,
+    "variation_pct": -37.15
+  },
+  {
+    "station": "Pigalle",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3501831,
+    "trafic_debut": 5589061,
+    "variation": -2087230,
+    "variation_pct": -37.34
+  },
+  {
+    "station": "Strasbourg-Saint-Denis",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 6345770,
+    "trafic_debut": 10145616,
+    "variation": -3799846,
+    "variation_pct": -37.45
+  },
+  {
+    "station": "Charles Michels",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3079569,
+    "trafic_debut": 4923871,
+    "variation": -1844302,
+    "variation_pct": -37.46
+  },
+  {
+    "station": "Bures-Sur-Yvette",
+    "reseau": "Rer",
+    "ville": "Bures Sur Yvette",
+    "trafic_fin": 446748,
+    "trafic_debut": 714901,
+    "variation": -268153,
+    "variation_pct": -37.51
+  },
+  {
+    "station": "Mairie Des Lilas",
+    "reseau": "Métro",
+    "ville": "Les Lilas",
+    "trafic_fin": 2894622,
+    "trafic_debut": 4656048,
+    "variation": -1761426,
+    "variation_pct": -37.83
+  },
+  {
+    "station": "Sentier",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2222744,
+    "trafic_debut": 3575805,
+    "variation": -1353061,
+    "variation_pct": -37.84
+  },
+  {
+    "station": "Place D'Italie",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 7119097,
+    "trafic_debut": 11462253,
+    "variation": -4343156,
+    "variation_pct": -37.89
+  },
+  {
+    "station": "Chatelet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 8350794,
+    "trafic_debut": 13466536,
+    "variation": -5115742,
+    "variation_pct": -37.99
+  },
+  {
+    "station": "Edgar Quinet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1349178,
+    "trafic_debut": 2178463,
+    "variation": -829285,
+    "variation_pct": -38.07
+  },
+  {
+    "station": "Miromesnil",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3647255,
+    "trafic_debut": 5895561,
+    "variation": -2248306,
+    "variation_pct": -38.14
+  },
+  {
+    "station": "Place Monge",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1837996,
+    "trafic_debut": 2971998,
+    "variation": -1134002,
+    "variation_pct": -38.16
+  },
+  {
+    "station": "Hotel De Ville",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 7251729,
+    "trafic_debut": 11764439,
+    "variation": -4512710,
+    "variation_pct": -38.36
+  },
+  {
+    "station": "Arts Et Metiers",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2403042,
+    "trafic_debut": 3899198,
+    "variation": -1496156,
+    "variation_pct": -38.37
+  },
+  {
+    "station": "La Defense",
+    "reseau": "Métro",
+    "ville": "Puteaux",
+    "trafic_fin": 9256802,
+    "trafic_debut": 15031139,
+    "variation": -5774337,
+    "variation_pct": -38.42
+  },
+  {
+    "station": "Rue Du Bac",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1423364,
+    "trafic_debut": 2314720,
+    "variation": -891356,
+    "variation_pct": -38.51
+  },
+  {
+    "station": "Lozere",
+    "reseau": "Rer",
+    "ville": "Palaiseau",
+    "trafic_fin": 501148,
+    "trafic_debut": 816797,
+    "variation": -315649,
+    "variation_pct": -38.64
+  },
+  {
+    "station": "Chaussee D'Antin-La Fayette",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4251916,
+    "trafic_debut": 6945565,
+    "variation": -2693649,
+    "variation_pct": -38.78
+  },
+  {
+    "station": "Pasteur",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3026286,
+    "trafic_debut": 4944020,
+    "variation": -1917734,
+    "variation_pct": -38.79
+  },
+  {
+    "station": "Malakoff-Plateau De Vanves",
+    "reseau": "Métro",
+    "ville": "Malakoff",
+    "trafic_fin": 2242320,
+    "trafic_debut": 3667554,
+    "variation": -1425234,
+    "variation_pct": -38.86
+  },
+  {
+    "station": "Bastille",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 8069243,
+    "trafic_debut": 13225099,
+    "variation": -5155856,
+    "variation_pct": -38.99
+  },
+  {
+    "station": "Saint-Georges",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 751555,
+    "trafic_debut": 1233216,
+    "variation": -481661,
+    "variation_pct": -39.06
+  },
+  {
+    "station": "Wagram",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1508617,
+    "trafic_debut": 2475539,
+    "variation": -966922,
+    "variation_pct": -39.06
+  },
+  {
+    "station": "Anatole France",
+    "reseau": "Métro",
+    "ville": "Levallois-Perret",
+    "trafic_fin": 2311825,
+    "trafic_debut": 3794787,
+    "variation": -1482962,
+    "variation_pct": -39.08
+  },
+  {
+    "station": "Glaciere",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3005750,
+    "trafic_debut": 4966081,
+    "variation": -1960331,
+    "variation_pct": -39.47
+  },
+  {
+    "station": "Republique",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 11079708,
+    "trafic_debut": 18340798,
+    "variation": -7261090,
+    "variation_pct": -39.59
+  },
+  {
+    "station": "Quatre-Septembre",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1165004,
+    "trafic_debut": 1929562,
+    "variation": -764558,
+    "variation_pct": -39.62
+  },
+  {
+    "station": "Denfert-Rochereau-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 3011780,
+    "trafic_debut": 5000661,
+    "variation": -1988881,
+    "variation_pct": -39.77
+  },
+  {
+    "station": "Corentin Cariou",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1697076,
+    "trafic_debut": 2833439,
+    "variation": -1136363,
+    "variation_pct": -40.11
+  },
+  {
+    "station": "Porte De Champerret",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2101673,
+    "trafic_debut": 3512664,
+    "variation": -1410991,
+    "variation_pct": -40.17
+  },
+  {
+    "station": "Saint-Michel-Notre-Dame",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 4376933,
+    "trafic_debut": 7355560,
+    "variation": -2978627,
+    "variation_pct": -40.49
+  },
+  {
+    "station": "Alesia",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3098136,
+    "trafic_debut": 5207485,
+    "variation": -2109349,
+    "variation_pct": -40.51
+  },
+  {
+    "station": "Courcelles",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1583429,
+    "trafic_debut": 2663534,
+    "variation": -1080105,
+    "variation_pct": -40.55
+  },
+  {
+    "station": "Pont De Levallois-Becon",
+    "reseau": "Métro",
+    "ville": "Levallois-Perret",
+    "trafic_fin": 2984777,
+    "trafic_debut": 5025588,
+    "variation": -2040811,
+    "variation_pct": -40.61
+  },
+  {
+    "station": "Villiers",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3586376,
+    "trafic_debut": 6063343,
+    "variation": -2476967,
+    "variation_pct": -40.85
+  },
+  {
+    "station": "Boissiere",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1224181,
+    "trafic_debut": 2070907,
+    "variation": -846726,
+    "variation_pct": -40.89
+  },
+  {
+    "station": "Rome",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1696331,
+    "trafic_debut": 2870252,
+    "variation": -1173921,
+    "variation_pct": -40.9
+  },
+  {
+    "station": "Maisons-Alfort-Les Juilliottes",
+    "reseau": "Métro",
+    "ville": "Maisons -Alfort",
+    "trafic_fin": 1297495,
+    "trafic_debut": 2196535,
+    "variation": -899040,
+    "variation_pct": -40.93
+  },
+  {
+    "station": "Odeon",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3478491,
+    "trafic_debut": 5896554,
+    "variation": -2418063,
+    "variation_pct": -41.01
+  },
+  {
+    "station": "Charles De Gaulle-Etoile-Rer",
+    "reseau": "Rer",
+    "ville": "Paris",
+    "trafic_fin": 4945694,
+    "trafic_debut": 8404924,
+    "variation": -3459230,
+    "variation_pct": -41.16
+  },
+  {
+    "station": "Garibaldi",
+    "reseau": "Métro",
+    "ville": "Saint Ouen",
+    "trafic_fin": 1965002,
+    "trafic_debut": 3346731,
+    "variation": -1381729,
+    "variation_pct": -41.29
+  },
+  {
+    "station": "Bonne Nouvelle",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2806227,
+    "trafic_debut": 4786149,
+    "variation": -1979922,
+    "variation_pct": -41.37
+  },
+  {
+    "station": "Concorde",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3401219,
+    "trafic_debut": 5847907,
+    "variation": -2446688,
+    "variation_pct": -41.84
+  },
+  {
+    "station": "Anvers",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3420749,
+    "trafic_debut": 5890665,
+    "variation": -2469916,
+    "variation_pct": -41.93
+  },
+  {
+    "station": "Richelieu-Drouot",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2994510,
+    "trafic_debut": 5157761,
+    "variation": -2163251,
+    "variation_pct": -41.94
+  },
+  {
+    "station": "Vavin",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1322588,
+    "trafic_debut": 2279221,
+    "variation": -956633,
+    "variation_pct": -41.97
+  },
+  {
+    "station": "Kleber",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 724215,
+    "trafic_debut": 1249446,
+    "variation": -525231,
+    "variation_pct": -42.04
+  },
+  {
+    "station": "Javel-Andre Citroen",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1589561,
+    "trafic_debut": 2745396,
+    "variation": -1155835,
+    "variation_pct": -42.1
+  },
+  {
+    "station": "Maison Blanche",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1203631,
+    "trafic_debut": 2085927,
+    "variation": -882296,
+    "variation_pct": -42.3
+  },
+  {
+    "station": "Gif-Sur-Yvette",
+    "reseau": "Rer",
+    "ville": "Gif Sur Yvette",
+    "trafic_fin": 442255,
+    "trafic_debut": 766786,
+    "variation": -324531,
+    "variation_pct": -42.32
+  },
+  {
+    "station": "Carrefour Pleyel",
+    "reseau": "Métro",
+    "ville": "Saint Denis",
+    "trafic_fin": 1535528,
+    "trafic_debut": 2669794,
+    "variation": -1134266,
+    "variation_pct": -42.49
+  },
+  {
+    "station": "Le Guichet",
+    "reseau": "Rer",
+    "ville": "Orsay",
+    "trafic_fin": 530706,
+    "trafic_debut": 923888,
+    "variation": -393182,
+    "variation_pct": -42.56
+  },
+  {
+    "station": "Crimee",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3543952,
+    "trafic_debut": 6175537,
+    "variation": -2631585,
+    "variation_pct": -42.61
+  },
+  {
+    "station": "Place Clichy",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5161932,
+    "trafic_debut": 9024733,
+    "variation": -3862801,
+    "variation_pct": -42.8
+  },
+  {
+    "station": "Mairie De Clichy",
+    "reseau": "Métro",
+    "ville": "Clichy",
+    "trafic_fin": 4043071,
+    "trafic_debut": 7089241,
+    "variation": -3046170,
+    "variation_pct": -42.97
+  },
+  {
+    "station": "Saint-Germain Des Pres",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2378860,
+    "trafic_debut": 4195883,
+    "variation": -1817023,
+    "variation_pct": -43.3
+  },
+  {
+    "station": "Maubert-Mutualite",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1280387,
+    "trafic_debut": 2260212,
+    "variation": -979825,
+    "variation_pct": -43.35
+  },
+  {
+    "station": "Franklin D. Roosevelt",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 6173830,
+    "trafic_debut": 10899310,
+    "variation": -4725480,
+    "variation_pct": -43.36
+  },
+  {
+    "station": "Blanche",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2167570,
+    "trafic_debut": 3829404,
+    "variation": -1661834,
+    "variation_pct": -43.4
+  },
+  {
+    "station": "Solferino",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1269143,
+    "trafic_debut": 2243672,
+    "variation": -974529,
+    "variation_pct": -43.43
+  },
+  {
+    "station": "La Defense-Rer",
+    "reseau": "Rer",
+    "ville": "Puteaux",
+    "trafic_fin": 17570475,
+    "trafic_debut": 31115228,
+    "variation": -13544753,
+    "variation_pct": -43.53
+  },
+  {
+    "station": "Cadet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1843984,
+    "trafic_debut": 3289639,
+    "variation": -1445655,
+    "variation_pct": -43.95
+  },
+  {
+    "station": "Jourdain",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1881321,
+    "trafic_debut": 3356879,
+    "variation": -1475558,
+    "variation_pct": -43.96
+  },
+  {
+    "station": "Cluny La Sorbonne",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1261818,
+    "trafic_debut": 2255703,
+    "variation": -993885,
+    "variation_pct": -44.06
+  },
+  {
+    "station": "Porte D'Auteuil",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 375748,
+    "trafic_debut": 671787,
+    "variation": -296039,
+    "variation_pct": -44.07
+  },
+  {
+    "station": "Invalides",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3482080,
+    "trafic_debut": 6290697,
+    "variation": -2808617,
+    "variation_pct": -44.65
+  },
+  {
+    "station": "Varenne",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 782697,
+    "trafic_debut": 1429509,
+    "variation": -646812,
+    "variation_pct": -45.25
+  },
+  {
+    "station": "Gaite",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1644148,
+    "trafic_debut": 3009210,
+    "variation": -1365062,
+    "variation_pct": -45.36
+  },
+  {
+    "station": "Etienne Marcel",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1705639,
+    "trafic_debut": 3131944,
+    "variation": -1426305,
+    "variation_pct": -45.54
+  },
+  {
+    "station": "Malesherbes",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1427143,
+    "trafic_debut": 2626600,
+    "variation": -1199457,
+    "variation_pct": -45.67
+  },
+  {
+    "station": "Grands Boulevards",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3737316,
+    "trafic_debut": 6889717,
+    "variation": -3152401,
+    "variation_pct": -45.76
+  },
+  {
+    "station": "Passy",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2080548,
+    "trafic_debut": 3835814,
+    "variation": -1755266,
+    "variation_pct": -45.76
+  },
+  {
+    "station": "Denfert-Rochereau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2543959,
+    "trafic_debut": 4701323,
+    "variation": -2157364,
+    "variation_pct": -45.89
+  },
+  {
+    "station": "Porte De Versailles",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3268157,
+    "trafic_debut": 6080322,
+    "variation": -2812165,
+    "variation_pct": -46.25
+  },
+  {
+    "station": "Sevres-Lecourbe",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1257040,
+    "trafic_debut": 2341763,
+    "variation": -1084723,
+    "variation_pct": -46.32
+  },
+  {
+    "station": "Funiculaire",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1528671,
+    "trafic_debut": 2850830,
+    "variation": -1322159,
+    "variation_pct": -46.38
+  },
+  {
+    "station": "Cambronne",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1636566,
+    "trafic_debut": 3140382,
+    "variation": -1503816,
+    "variation_pct": -47.89
+  },
+  {
+    "station": "Dupleix",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2028963,
+    "trafic_debut": 3905952,
+    "variation": -1876989,
+    "variation_pct": -48.05
+  },
+  {
+    "station": "Porte De Choisy",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1592144,
+    "trafic_debut": 3094950,
+    "variation": -1502806,
+    "variation_pct": -48.56
+  },
+  {
+    "station": "Rambuteau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2127291,
+    "trafic_debut": 4139059,
+    "variation": -2011768,
+    "variation_pct": -48.6
+  },
+  {
+    "station": "Charles De Gaulle-Etoile",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4291663,
+    "trafic_debut": 8381433,
+    "variation": -4089770,
+    "variation_pct": -48.8
+  },
+  {
+    "station": "Cour Saint-Emilion",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2985122,
+    "trafic_debut": 5859214,
+    "variation": -2874092,
+    "variation_pct": -49.05
+  },
+  {
+    "station": "Bourse",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1725043,
+    "trafic_debut": 3410557,
+    "variation": -1685514,
+    "variation_pct": -49.42
+  },
+  {
+    "station": "Palais-Royal",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4822599,
+    "trafic_debut": 9621986,
+    "variation": -4799387,
+    "variation_pct": -49.88
+  },
+  {
+    "station": "Marcadet-Poissonniers",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3982005,
+    "trafic_debut": 7963672,
+    "variation": -3981667,
+    "variation_pct": -50.0
+  },
+  {
+    "station": "Nationale",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1320290,
+    "trafic_debut": 2641580,
+    "variation": -1321290,
+    "variation_pct": -50.02
+  },
+  {
+    "station": "Barbes-Rochechouart",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5390939,
+    "trafic_debut": 10856026,
+    "variation": -5465087,
+    "variation_pct": -50.34
+  },
+  {
+    "station": "Saint-Michel",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3747385,
+    "trafic_debut": 7562865,
+    "variation": -3815480,
+    "variation_pct": -50.45
+  },
+  {
+    "station": "Marne-La-Vallee-Chessy",
+    "reseau": "Rer",
+    "ville": "Montévrain",
+    "trafic_fin": 2525654,
+    "trafic_debut": 5157016,
+    "variation": -2631362,
+    "variation_pct": -51.02
+  },
+  {
+    "station": "Guy Moquet",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 2205313,
+    "trafic_debut": 4587665,
+    "variation": -2382352,
+    "variation_pct": -51.93
+  },
+  {
+    "station": "Cite",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1004657,
+    "trafic_debut": 2109969,
+    "variation": -1105312,
+    "variation_pct": -52.39
+  },
+  {
+    "station": "Opera",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 5193831,
+    "trafic_debut": 10981914,
+    "variation": -5788083,
+    "variation_pct": -52.71
+  },
+  {
+    "station": "Trinite-D'Estienne D'Orves",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1051982,
+    "trafic_debut": 2226802,
+    "variation": -1174820,
+    "variation_pct": -52.76
+  },
+  {
+    "station": "Esplanade De La Defense",
+    "reseau": "Métro",
+    "ville": "Puteaux",
+    "trafic_fin": 4708183,
+    "trafic_debut": 10317385,
+    "variation": -5609202,
+    "variation_pct": -54.37
+  },
+  {
+    "station": "Brochant",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1543298,
+    "trafic_debut": 3383369,
+    "variation": -1840071,
+    "variation_pct": -54.39
+  },
+  {
+    "station": "Porte Maillot",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 4138301,
+    "trafic_debut": 9083545,
+    "variation": -4945244,
+    "variation_pct": -54.44
+  },
+  {
+    "station": "Champs-Elysees-Clemenceau",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 1909005,
+    "trafic_debut": 4300906,
+    "variation": -2391901,
+    "variation_pct": -55.61
+  },
+  {
+    "station": "Bir-Hakeim",
+    "reseau": "Métro",
+    "ville": "Paris",
+    "trafic_fin": 3362908,
+    "trafic_debut": 7932555,
+    "variation": -4569647,
+    "variation_pct": -57.61
+  }
+]
