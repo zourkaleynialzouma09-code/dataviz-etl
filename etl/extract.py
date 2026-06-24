@@ -1,8 +1,7 @@
 
 """Extraction des fichiers CSV bruts.
 
-Ce module reste volontairement simple : le jour de l'examen, il est facile
-d'ajouter une nouvelle source CSV ou de changer le séparateur.
+
 """
 
 import re

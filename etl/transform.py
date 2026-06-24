@@ -1,8 +1,7 @@
 
 """Transformation des données nettoyées en indicateurs exploitables.
 
-Chaque fonction produit une structure simple : liste de dictionnaires ou dict.
-Cela permet à Chart.js de consommer facilement les fichiers JSON.
+
 """
 
 import pandas as pd

@@ -1,1 +1,67 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Évolution - DataViz ETL</title><link rel="stylesheet" href="css/style.css"><script src="https://cdn.jsdelivr.net/npm/chart.js"></script></head><body><nav class="navbar"><a class="brand" href="index.html">DataViz ETL</a><div><a href="index.html">Accueil</a><a href="stations.html">Stations</a><a href="evolution.html">Évolution</a><a href="defense.html">La Défense</a><a href="interpretation.html">Interprétation</a></div></nav><main><section class="hero"><h1>Évolution 2016-2021</h1><p>Comparaison annuelle du trafic entrant et identification des hausses et baisses les plus marquées.</p></section><section class="container"><div class="grid"><article class="card half"><h2>Trafic total</h2><canvas id="chartEvolutionFull"></canvas></article><article class="card half"><h2>Variation annuelle</h2><canvas id="chartVariation"></canvas></article><article class="card half"><h2>Plus fortes progressions</h2><table><thead><tr><th>Station</th><th>Début</th><th>Fin</th><th>%</th></tr></thead><tbody id="progressions"></tbody></table></article><article class="card half"><h2>Plus fortes baisses</h2><table><thead><tr><th>Station</th><th>Début</th><th>Fin</th><th>%</th></tr></thead><tbody id="baisses"></tbody></table></article></div></section></main><footer class="footer">Projet E6 BTS SIO SLAM — Pipeline ETL et data visualisation</footer><script src="js/data.js"></script><script src="js/evolution.js"></script></body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Évolution - DataViz ETL</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">DataViz ETL</a>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="stations.html">Stations</a>
+      <a href="evolution.html">Évolution</a>
+      <a href="defense.html">La Défense</a>
+      <a href="interpretation.html">Interprétation</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1>Évolution 2016-2021</h1>
+      <p>Comparaison annuelle du trafic entrant et identification des hausses et baisses les plus marquées.</p>
+    </section>
+
+    <section class="container">
+      <div class="grid">
+        <article class="card half">
+          <h2>Trafic total</h2>
+          <canvas id="chartEvolutionFull"></canvas>
+        </article>
+
+        <article class="card half">
+          <h2>Variation annuelle</h2>
+          <canvas id="chartVariation"></canvas>
+        </article>
+
+        <article class="card half">
+          <h2>Plus fortes progressions</h2>
+          <table>
+            <thead>
+              <tr><th>Station</th><th>Début</th><th>Fin</th><th>%</th></tr>
+            </thead>
+            <tbody id="progressions"></tbody>
+          </table>
+        </article>
+
+        <article class="card half">
+          <h2>Plus fortes baisses</h2>
+          <table>
+            <thead>
+              <tr><th>Station</th><th>Début</th><th>Fin</th><th>%</th></tr>
+            </thead>
+            <tbody id="baisses"></tbody>
+          </table>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Projet E6 BTS SIO SLAM — Pipeline ETL et data visualisation</footer>
+  <script src="js/data.js"></script>
+  <script src="js/evolution.js"></script>
+</body>
+</html>

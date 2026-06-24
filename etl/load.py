@@ -1,1 +1,0 @@
-print("Chargement des données...")
